@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Projects\\\\machine-hub\\\\app\\\\lib\" \"c:\\\\Projects\\\\machine-hub\\\\app\\\\components\" \"c:\\\\Projects\\\\machine-hub\\\\app\\\\categories\\\\[slug]\" \"c:\\\\Projects\\\\machine-hub\\\\app\\\\about\")",
+      "Bash(npm run *)",
+      "Bash(echo \"PID: $!\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/)",
+      "Bash(curl -s http://localhost:3000/categories/construction-earthmoving)",
+      "WebFetch(domain:bsmindia.com)"
+    ],
+    "additionalDirectories": [
+      "c:\\Projects\\machine-hub\\app\\categories"
+    ]
+  }
+}
